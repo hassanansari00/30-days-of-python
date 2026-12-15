@@ -1,4 +1,3 @@
-# 30-days-of-python
 # 30 Days of Python
 
 My daily solutions, exercises, and notes for the **30 Days of Python** challenge.
